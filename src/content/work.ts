@@ -18,11 +18,19 @@ export const workCards: WorkCard[] = [
   },
   {
     id: 'regression',
-    title: '50% reduction in regression effort.',
-    text: 'Came from automating the critical, compliance-heavy payroll workflows.',
+    title: '50% less regression effort, as the only QA.',
+    text: 'I automated the critical, compliance-heavy payroll workflows on my own.',
     company: 'Payroo',
     label: 'Quality Assurance Engineer',
     tilt: 0.48,
+  },
+  {
+    id: 'releases',
+    title: 'The QA voice in global release calls.',
+    text: 'At release time I work with the global team to agree on product quality, share what testing found, and turn findings into agreed fixes.',
+    company: 'Payroo',
+    label: 'Global releases',
+    tilt: -0.36,
   },
   {
     id: 'ai',
@@ -30,14 +38,6 @@ export const workCards: WorkCard[] = [
     text: 'Claude and Playwright MCP help generate and debug scripts. Each is reviewed against compliance rules before merging.',
     company: 'Payroo',
     label: 'AI-assisted automation',
-    tilt: -0.36,
-  },
-  {
-    id: 'pipeline',
-    title: 'Automated checks on every deployment.',
-    text: 'A GitHub Actions pipeline runs the suites on each deployment and before every release, with issues routed to Jira.',
-    company: 'Payroo',
-    label: 'Release quality',
     tilt: 0.6,
   },
   {
@@ -59,18 +59,26 @@ export const workCards: WorkCard[] = [
   {
     id: 'impact',
     title: 'Testing that shapes product decisions.',
-    text: 'After each decision I run impact analysis across payroll, STP, SuperStream and partner apps, and turn findings into agreed fixes.',
+    text: 'After each decision I run impact analysis across payroll, STP, SuperStream and partner apps, so regression covers the highest-risk flows.',
     company: 'Payroo',
     label: 'Product impact',
     tilt: -0.54,
   },
   {
     id: 'akrivia',
+    title: 'Point of contact for four HR modules.',
+    text: 'As SPOC for Leave, Time and Attendance, Timesheets and Letters, I guided team members and helped decide on application features.',
+    company: 'Akrivia HCM',
+    label: 'SPOC and SDET',
+    tilt: 0.72,
+  },
+  {
+    id: 'akrivia-leave',
     title: '40% less regression effort in Leave.',
     text: 'Developed a Cypress framework in CI/CD, ran 100+ cases, and stabilised the Timesheets and Letters suites.',
     company: 'Akrivia HCM',
     label: 'SDET',
-    tilt: 0.72,
+    tilt: -0.3,
   },
 ];
 

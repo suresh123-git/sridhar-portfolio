@@ -63,10 +63,6 @@
   color: var(--accent);
 }
 
-.cd.peekcd .by {
-  display: block;
-}
-
 .cd:target {
   box-shadow: 0 0 0 2px var(--accent);
   animation: 1.5s ease-out flash;
@@ -76,25 +72,4 @@
   0%, 60% {
     background-color: var(--mark);
   }
-}
-
-.cd.peekcd {
-  color: #f2f2f2;
-  background: #1c1c1c;
-  display: block;
-  box-shadow: 0 10px 24px -14px #000;
-}
-
-.cd.peekcd:hover {
-  box-shadow: 0 0 0 2px var(--accent);
-  text-decoration: none;
-}
-
-.cd.peekcd .by {
-  color: var(--accent);
-  font-weight: 500;
-}
-
-.cd.peekcd .by {
-  color: #ff6a3d;
 }

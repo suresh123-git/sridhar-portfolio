@@ -18,9 +18,9 @@ export const headline = {
 };
 
 export const keyFacts = [
-  { value: '3.6+', label: 'years testing payroll and HR platforms' },
-  { value: '50%', label: 'less regression effort at Payroo' },
-  { value: '5', label: 'payroll areas on one Playwright framework' },
+  { value: '3.6+ years', label: 'testing payroll and HR platforms' },
+  { value: 'Sole QA engineer', label: 'owning quality for Payroo’s web, API, mobile and partner apps' },
+  { value: 'AI + Playwright', label: 'Claude-assisted test scripts, reviewed before merging' },
 ];
 
 export const terms = {
@@ -47,8 +47,8 @@ export const stack: Card[] = [
 export const approach: Card[] = [
   { title: 'Compliance first', text: 'Cases check STP, SuperStream, payroll tax and award rules' },
   { title: 'Risk-based regression', text: 'Coverage focuses on the highest-risk flows after each product decision' },
-  { title: 'Early defect detection', text: 'Checks run before every release, so issues reach the team sooner' },
-  { title: 'Shared release calls', text: 'Quality and release decisions are made with the global team' },
+  { title: 'Early defect detection', text: 'GitHub Actions runs the suites on every deployment and before every release' },
+  { title: 'Requirements verified', text: 'Partner apps and mobile builds are checked against requirements before release' },
 ];
 
 export const path = [

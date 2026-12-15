@@ -1,4 +1,5 @@
 import { profile } from '../content/profile';
+import { ThemeToggle } from './ThemeToggle';
 
 export function NavBar() {
   return (
@@ -13,6 +14,7 @@ export function NavBar() {
           <a href="#path">Path</a>
           <a href="#contact">Contact</a>
         </nav>
+        <ThemeToggle />
         <a className="cv" href={profile.resume} download>
           Resume
         </a>

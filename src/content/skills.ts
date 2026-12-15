@@ -12,7 +12,7 @@ export const skillAreas: SkillArea[] = [
   { name: 'Partner apps', color: '#e0453f', skills: ['Beam', 'Deputy', 'Xero', 'Enable HR'] },
   { name: 'Mobile', color: '#17b29a', skills: ['Android APK', 'iOS builds'] },
   { name: 'Compliance', color: '#c99a10', skills: ['STP Phase 2', 'SuperStream', 'Payroll tax', 'Award rules'] },
-  { name: 'Product impact', color: '#3aa65a', skills: ['Global team', 'Impact analysis', 'Agreed fixes'] },
+  { name: 'Product impact', color: '#3aa65a', skills: ['Release calls', 'Impact analysis', 'Agreed fixes'] },
   { name: 'Testing fundamentals', color: '#2aa3d6', skills: ['STLC and SDLC', 'Risk-based regression', 'Quality gates', 'Agile and Scrum'] },
-  { name: 'Akrivia HCM', color: '#c04ad0', skills: ['Cypress framework', '40% less regression', '100+ test cases'] },
+  { name: 'Akrivia HCM', color: '#c04ad0', skills: ['SPOC, four modules', '40% less regression', '100+ test cases'] },
 ];

@@ -20,7 +20,8 @@ export function About() {
           <div className="about-text">
             <p className="intro">
               I test <Term tip={terms.compliance}>Australian payroll compliance</Term> and HR platforms. I design the
-              automation and own quality across UI, API, mobile and partner apps.
+              automation, own quality across UI, API, mobile and partner apps, and work with a global team on release
+              decisions.
             </p>
             <p>
               Domain depth across <Term tip={terms.stp}>STP Phase 2</Term>,{' '}
@@ -28,8 +29,10 @@ export function About() {
               <Term tip={terms.awards}>award rules</Term> and <Term tip={terms.ato}>ATO reporting</Term>.
             </p>
             <p>
-              I joined <a href="#framework">Payroo</a> in January 2026. Before that, I was an SDET at{' '}
-              <a href="#akrivia">Akrivia HCM</a>, where I started as a testing intern in 2023.
+              I joined <a href="#framework">Payroo</a> in January 2026 as its only QA engineer, and own testing from
+              requirement to release. Before that, at{' '}
+              <a href="#akrivia">Akrivia HCM</a>, I grew from testing intern to SDET and became the point of contact for
+              four HR modules.
             </p>
             <p className="hint">Hover over or tap a highlighted term to see its definition.</p>
           </div>

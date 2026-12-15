@@ -4,13 +4,6 @@
   grid-column: 1 / -1;
 }
 
-@media (prefers-color-scheme: dark) {
-  .hl .big {
-    background: #000;
-  }
-
-}
-
 .hl .big {
   padding: 22px 22px 18px;
 }

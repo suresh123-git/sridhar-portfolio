@@ -6,8 +6,20 @@
     <title>Illa Bala Sridhar | QA Automation Engineer, Playwright and Payroll</title>
     <meta name="description" content="QA automation engineer with 3.6+ years of experience in Playwright, Cypress and Postman. Leads the Playwright framework at Payroo, an Australian payroll platform." />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#f4f4f4" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#000000" />
+    <script>
+      // Runs before the page shows, so a saved theme never flashes the wrong colours
+      (function () {
+        var device = matchMedia('(prefers-color-scheme: dark)');
+        function apply() {
+          var saved = null;
+          try { saved = localStorage.getItem('theme'); } catch (e) {}
+          document.documentElement.dataset.theme = saved || (device.matches ? 'dark' : 'light');
+        }
+        apply();
+        device.addEventListener('change', apply);
+      })();
+    </script>
     <meta property="og:type" content="profile" />
     <meta property="og:title" content="Illa Bala Sridhar | QA Automation Engineer" />
     <meta property="og:description" content="Australian payroll compliance, with 3.6+ years in Playwright, Cypress and Postman." />
