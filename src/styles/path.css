@@ -1,0 +1,33 @@
+.path {
+  grid-template-columns: 220px 1fr;
+  display: grid;
+  position: relative;
+}
+
+.path dt, .path dd {
+  border-bottom: 1px solid var(--rule2);
+  margin: 0;
+  padding: 11px 0;
+}
+
+.path dt {
+  color: var(--mute);
+  font: 13px var(--m);
+  padding-top: 13px;
+}
+
+@media (width <= 600px) {
+  .path {
+    grid-template-columns: 1fr;
+  }
+
+  .path dt {
+    border: 0;
+    padding-bottom: 0;
+  }
+
+  .path dd {
+    padding-top: 2px;
+  }
+
+}

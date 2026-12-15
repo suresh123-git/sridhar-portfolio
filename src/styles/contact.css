@@ -1,0 +1,96 @@
+.row2 {
+  grid-template-columns: 1.2fr 1fr;
+  align-items: stretch;
+  gap: 48px;
+  display: grid;
+}
+
+.ph {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 8%;
+  border-radius: 2px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.rt {
+  flex-direction: column;
+  justify-content: center;
+  gap: 32px;
+  display: flex;
+}
+
+.row2 p {
+  max-width: 48ch;
+  font-size: 18px;
+}
+
+.links {
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  display: grid;
+}
+
+.links .tile {
+  background: var(--tile2);
+  font: 400 16px/1.2 var(--f);
+  color: var(--ink);
+  cursor: pointer;
+  border: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 8px 16px;
+  display: flex;
+}
+
+.links .wide {
+  flex-direction: row;
+  grid-column: 1 / -1;
+  justify-content: center;
+  gap: 12px;
+}
+
+.links .tile svg {
+  width: 22px;
+  height: 22px;
+  fill: var(--ink);
+  opacity: .7;
+}
+
+.links .tile:hover {
+  background: var(--rule);
+  text-decoration: none;
+}
+
+.links .tile:hover svg {
+  fill: var(--accent);
+}
+
+@media (width <= 760px) {
+  .row2 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Additions to the original design */
+.links .tile:hover {
+  text-decoration: none;
+}
+
+.links .cv, .links .cv:hover {
+  color: #111;
+  background: #ff6a3d;
+}
+
+.links .cv:hover {
+  background: #ff8560;
+}
+
+.links .cv svg, .links .cv:hover svg {
+  fill: #111;
+  opacity: 1;
+}

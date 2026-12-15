@@ -1,0 +1,29 @@
+# Render Blueprint: builds the portfolio and hosts it as a static site.
+# In Render, choose New > Blueprint and pick this repository.
+services:
+  - type: web
+    name: bala-sridhar-portfolio
+    runtime: static
+    branch: main
+    autoDeployTrigger: commit
+    # Link previews need the site's full address. Render supplies its own address;
+    # set VITE_SITE_URL in Render (with a trailing slash) if you add a custom domain.
+    buildCommand: npm ci --include=dev && VITE_SITE_URL="${VITE_SITE_URL:-$RENDER_EXTERNAL_URL/}" npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+    headers:
+      # File names in assets/ change whenever their content does, so browsers can keep them
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin

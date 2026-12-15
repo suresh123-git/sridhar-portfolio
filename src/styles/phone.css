@@ -1,0 +1,121 @@
+/* Phone layout: shorter page, swipeable rows, section menu always in view. Loaded last. */
+.swipe {
+  display: none;
+}
+
+@media (width <= 900px) {
+  /* The name row scrolls away and the menu row stays */
+  .barwrap {
+    position: sticky;
+    top: -58px;
+  }
+
+  .bar {
+    row-gap: 0;
+    padding-block: 0;
+  }
+
+  .bar .name {
+    line-height: 58px;
+  }
+
+  .bl {
+    scrollbar-width: none;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .bl a {
+    flex: none;
+    padding: 10px 0;
+  }
+
+  section[id] {
+    scroll-margin-top: 40px;
+  }
+
+  article[id] {
+    scroll-margin-top: 64px;
+  }
+}
+
+@media (width <= 560px) {
+  .sec, .peek, .peek.apis {
+    padding: 36px 0;
+  }
+
+  .sec h2 {
+    margin-bottom: 16px;
+  }
+
+  .swipe {
+    color: var(--mute);
+    margin-bottom: 10px;
+    font-size: 14px;
+    display: block;
+  }
+
+  .peek .swipe {
+    color: #a0a0a0;
+  }
+
+  .peek .lede {
+    margin-bottom: 14px;
+  }
+
+  /* Rows run to the screen edge, with the next card showing */
+  .wk, .steps {
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    scroll-padding-inline: 20px;
+    gap: 12px;
+    margin-inline: -20px;
+    padding: 6px 20px 26px;
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .wk::-webkit-scrollbar, .steps::-webkit-scrollbar, .bl::-webkit-scrollbar {
+    display: none;
+  }
+
+  .wk .cd {
+    scroll-snap-align: start;
+    flex: 0 0 82%;
+    transform: none;
+  }
+
+  .steps li, .steps li:nth-child(n) {
+    scroll-snap-align: start;
+    flex: 0 0 66%;
+    margin: 0;
+  }
+
+  .tiles {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tiles li {
+    padding: 14px;
+  }
+
+  .tiles b {
+    font-size: 16px;
+  }
+
+  .tiles span {
+    font-size: 13.5px;
+  }
+
+  .group + .group {
+    margin-top: 24px;
+  }
+
+  .term.win, .pm {
+    margin-top: 8px;
+  }
+
+  .pm pre {
+    height: 230px;
+  }
+}

@@ -1,0 +1,380 @@
+.map svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.map .ring {
+  fill: none;
+  stroke: var(--ring);
+  stroke-width: 1px;
+}
+
+.map .ln {
+  fill: none;
+  stroke-width: 1px;
+  opacity: .8;
+  transition: opacity .2s;
+}
+
+.map text {
+  font: 12.5px var(--f);
+  fill: var(--lab);
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.map text.hl {
+  font: 600 13.5px var(--f);
+  fill: var(--labh);
+  stroke-width: 5px;
+}
+
+.map g.hub {
+  transition: opacity .2s;
+}
+
+.map g.hub .hc {
+  transition: r .15s;
+}
+
+.map g.hub.on .hc {
+  r: 8px;
+}
+
+.map {
+  position: relative;
+}
+
+.rp {
+  font: 11px var(--m);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  border: 1px solid var(--rule);
+  color: var(--mute);
+  cursor: pointer;
+  background: none;
+  border-radius: 999px;
+  padding: 3px 12px;
+  position: absolute;
+  top: 8px;
+  left: 0;
+}
+
+.rp:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+@media (width <= 760px) {
+  .rp {
+    z-index: 2;
+    background: var(--bg);
+    padding: 8px 16px;
+    font-size: 12px;
+    top: 4px;
+    left: 0;
+  }
+
+}
+
+.map svg.dim g.hub:not(.on) {
+  opacity: .14;
+}
+
+.mo {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 18px 0 4px;
+}
+
+.mo-stage {
+  aspect-ratio: 388 / 214;
+  width: 100%;
+  position: relative;
+}
+
+.mo-stage svg {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  display: block;
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+
+.mo-ring {
+  fill: none;
+  stroke: var(--ring);
+  stroke-width: 1.2px;
+}
+
+.mo-ln {
+  fill: none;
+  stroke-width: 1.3px;
+  stroke-linecap: round;
+  opacity: .85;
+  transition: stroke-width .3s;
+}
+
+.mo-dot {
+  fill: none;
+  stroke-width: 5.5px;
+  stroke-linecap: round;
+}
+
+.mo-c0 {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 9px;
+  stroke-linecap: round;
+}
+
+.mo-g {
+  opacity: .38;
+  transition: opacity .3s;
+}
+
+.mo-g.on {
+  opacity: 1;
+}
+
+.mo-g.on .mo-ln {
+  stroke-width: 2px;
+}
+
+@keyframes moin {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.mo-h {
+  border: 2px solid var(--c);
+  background: var(--bg);
+  width: 30px;
+  height: 30px;
+  color: var(--c);
+  font: 600 12px/1 var(--m);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  animation: .45s ease-out backwards mopop;
+  animation-delay: calc(var(--i, 0)*60ms + .15s);
+  border-radius: 50%;
+  place-items: center;
+  padding: 0;
+  transition: transform .2s, background .2s, color .2s, box-shadow .2s;
+  display: grid;
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.mo-h:after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+.mo-h.on {
+  background: var(--c);
+  color: #fff;
+  box-shadow: 0 0 0 5px color-mix(in srgb,var(--c) 22%,transparent),0 6px 16px -4px var(--c);
+  transform: translate(-50%, -50%) scale(1.25);
+}
+
+@keyframes mopop {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(.4);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.mo-card {
+  background: var(--tile);
+  border-left: 3px solid var(--c, var(--accent));
+  border-radius: 12px;
+  min-height: 158px;
+  margin-top: 10px;
+  padding: 14px 16px 12px;
+  transition: border-color .25s;
+}
+
+.mo-t {
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+  display: flex;
+}
+
+.mo-t b {
+  color: var(--c, var(--accent));
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mo-t small {
+  font: 11.5px var(--m);
+  color: var(--mute);
+}
+
+.mo-c {
+  flex-wrap: wrap;
+  gap: 6px;
+  display: flex;
+}
+
+.mo-c span {
+  border: 1px solid color-mix(in srgb,var(--c) 45%,var(--rule));
+  background: color-mix(in srgb,var(--c) 9%,transparent);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 13.5px;
+  line-height: 1.3;
+  animation: .3s ease-out backwards moin;
+}
+
+.mo-hint {
+  text-align: center;
+  font: 11.5px var(--m);
+  color: var(--mute);
+  margin-top: 8px;
+}
+
+/* Hidden until the grow-in starts; shown after 1.5s even if the script never runs */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .map > svg:not(.ready) {
+    animation: 1.5s step-end backwards map-wait;
+  }
+}
+
+@keyframes map-wait {
+  from {
+    visibility: hidden;
+  }
+}
+
+.mo {
+  display: none;
+}
+
+.mo .mo-h {
+  color: var(--ink);
+}
+
+.mo .mo-h.on {
+  color: #111;
+}
+
+.mo .mo-t b {
+  color: var(--ink);
+}
+
+@media (width <= 760px) {
+  .map {
+    display: none;
+  }
+
+  .mo {
+    display: block;
+  }
+
+  .mo-hint {
+    margin-bottom: 14px;
+  }
+
+}
+
+.hero {
+  padding-top: 24px;
+}
+
+.pitch {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 20px 64px;
+  padding-bottom: 20px;
+  display: grid;
+}
+
+.pitch h1 {
+  font: 600 clamp(26px, 2.8vw, 36px)/1.15 var(--f);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.pitch p {
+  color: var(--mute);
+  margin-top: 8px;
+}
+
+.facts {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  display: grid;
+}
+
+.facts div {
+  border-left: 2px solid var(--accent);
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding-left: 14px;
+  display: flex;
+}
+
+.facts dd {
+  letter-spacing: -.03em;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.facts dt {
+  color: var(--mute);
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+@media (width <= 900px) {
+  .pitch {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width <= 480px) {
+  .facts {
+    gap: 12px;
+  }
+
+  .facts div {
+    padding-left: 10px;
+  }
+
+  .facts dd {
+    font-size: 26px;
+  }
+
+  .facts dt {
+    font-size: 13px;
+  }
+}
+
+/* Keeps the headline and the whole graph on the first screen */
+.map svg {
+  max-height: max(380px, 100svh - 230px);
+}
