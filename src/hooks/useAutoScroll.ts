@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 
-const PAUSE = 4000;
+const PAUSE = 2000;
+const PAUSE_AFTER_TOUCH = 4000;
 
 /**
  * Moves a swipeable row on by one card at a time while it is on screen, then back to the start.
@@ -27,16 +28,21 @@ export function useAutoScroll<T extends HTMLElement>() {
       row.scrollTo({ left: atEnd ? 0 : row.scrollLeft + step, behavior: 'smooth' });
     };
 
-    const hold = () => clearInterval(timer);
-    const restart = () => {
+    const hold = () => clearTimeout(timer);
+    const start = (delay: number) => {
       hold();
-      if (visible) timer = window.setInterval(next, PAUSE);
+      if (!visible) return;
+      timer = window.setTimeout(() => {
+        next();
+        start(PAUSE);
+      }, delay);
     };
+    const resume = () => start(PAUSE_AFTER_TOUCH);
 
     const observer = new IntersectionObserver(
       ([entry]) => {
         visible = entry.isIntersecting;
-        restart();
+        start(PAUSE);
       },
       { threshold: 0.6 },
     );
@@ -44,9 +50,9 @@ export function useAutoScroll<T extends HTMLElement>() {
 
     const events: [string, () => void][] = [
       ['touchstart', hold],
-      ['touchend', restart],
-      ['touchcancel', restart],
-      ['wheel', restart],
+      ['touchend', resume],
+      ['touchcancel', resume],
+      ['wheel', resume],
     ];
     events.forEach(([type, handler]) => row.addEventListener(type, handler, { passive: true }));
     return () => {
