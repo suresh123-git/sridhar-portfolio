@@ -4,7 +4,8 @@ const PAUSE = 4000;
 
 /**
  * Moves a swipeable row on by one card at a time while it is on screen, then back to the start.
- * Stops for good once the visitor touches the row or follows a link to one of its cards.
+ * Waits while the visitor is touching the row and carries on once they leave it alone, because
+ * scrolling down a phone page also touches the cards. Stays put while a linked card is in the row.
  * Does nothing where the cards already fit, as on desktop.
  */
 export function useAutoScroll<T extends HTMLElement>() {
@@ -14,10 +15,11 @@ export function useAutoScroll<T extends HTMLElement>() {
     const row = ref.current!;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let timer = 0;
+    let visible = false;
 
     const next = () => {
       const end = row.scrollWidth - row.clientWidth;
-      if (end < 2) return;
+      if (end < 2 || row.querySelector(':target, :focus-visible')) return;
       const edge = row.getBoundingClientRect().left + parseFloat(getComputedStyle(row).paddingLeft);
       const offsets = [...row.children].map((card) => card.getBoundingClientRect().left - edge);
       const step = offsets.find((offset) => offset > 8);
@@ -25,31 +27,32 @@ export function useAutoScroll<T extends HTMLElement>() {
       row.scrollTo({ left: atEnd ? 0 : row.scrollLeft + step, behavior: 'smooth' });
     };
 
+    const hold = () => clearInterval(timer);
+    const restart = () => {
+      hold();
+      if (visible) timer = window.setInterval(next, PAUSE);
+    };
+
     const observer = new IntersectionObserver(
       ([entry]) => {
-        clearInterval(timer);
-        if (entry.isIntersecting) timer = window.setInterval(next, PAUSE);
+        visible = entry.isIntersecting;
+        restart();
       },
       { threshold: 0.6 },
     );
-
-    const stop = () => {
-      clearInterval(timer);
-      observer.disconnect();
-    };
-    const stopIfLinked = () => {
-      if (row.querySelector(':target')) stop();
-    };
-    const touches = ['pointerdown', 'touchstart', 'wheel', 'focusin'];
-
     observer.observe(row);
-    stopIfLinked();
-    touches.forEach((type) => row.addEventListener(type, stop, { passive: true }));
-    window.addEventListener('hashchange', stopIfLinked);
+
+    const events: [string, () => void][] = [
+      ['touchstart', hold],
+      ['touchend', restart],
+      ['touchcancel', restart],
+      ['wheel', restart],
+    ];
+    events.forEach(([type, handler]) => row.addEventListener(type, handler, { passive: true }));
     return () => {
-      stop();
-      touches.forEach((type) => row.removeEventListener(type, stop));
-      window.removeEventListener('hashchange', stopIfLinked);
+      hold();
+      observer.disconnect();
+      events.forEach(([type, handler]) => row.removeEventListener(type, handler));
     };
   }, []);
 
