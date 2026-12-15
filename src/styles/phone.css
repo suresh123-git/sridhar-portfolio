@@ -40,6 +40,38 @@
 }
 
 @media (width <= 560px) {
+  .pitch p {
+    font-size: 14px;
+  }
+
+  .facts {
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .facts div {
+    padding-left: 10px;
+  }
+
+  .facts .full {
+    display: none;
+  }
+
+  .facts .short {
+    display: inline;
+  }
+
+  .facts dd {
+    white-space: nowrap;
+    font-size: 18px;
+  }
+
+  .facts dt {
+    margin-top: 3px;
+    font-size: 13px;
+  }
+
   .sec, .peek, .peek.apis {
     padding: 36px 0;
   }
@@ -120,7 +152,25 @@
   }
 }
 
+@media (width <= 374px) {
+  .pitch h1 {
+    font-size: 25px;
+  }
+
+  .pitch p {
+    font-size: 13.5px;
+  }
+}
+
 @media (width <= 360px) {
+  .facts dd {
+    font-size: 16px;
+  }
+
+  .facts dt {
+    font-size: 12px;
+  }
+
   .bar {
     column-gap: 8px;
   }

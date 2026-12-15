@@ -11,10 +11,16 @@ export function Hero() {
           <p>{headline.text}</p>
         </div>
         <dl className="facts">
-          {keyFacts.map(({ value, label }) => (
+          {keyFacts.map(({ value, label, short }) => (
             <div key={value}>
-              <dt>{label}</dt>
-              <dd>{value}</dd>
+              <dt>
+                <span className="full">{label}</span>
+                <span className="short">{short[1]}</span>
+              </dt>
+              <dd>
+                <span className="full">{value}</span>
+                <span className="short">{short[0]}</span>
+              </dd>
             </div>
           ))}
         </dl>

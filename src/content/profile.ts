@@ -17,10 +17,11 @@ export const headline = {
   text: 'Open to Senior QA, QA Automation and SDET roles.',
 };
 
+// `short` is the phone version, where the three facts sit side by side.
 export const keyFacts = [
-  { value: '3.6+ years', label: 'testing payroll and HR platforms' },
-  { value: 'Sole QA engineer', label: 'owning quality for Payroo’s web, API, mobile and partner apps' },
-  { value: 'AI + Playwright', label: 'Claude-assisted test scripts, reviewed before merging' },
+  { value: '3.6+ years', label: 'testing payroll and HR platforms', short: ['3.6+ years', 'payroll and HR'] },
+  { value: 'Sole QA engineer', label: 'owning quality for Payroo’s web, API, mobile and partner apps', short: ['Sole QA', 'at Payroo'] },
+  { value: 'AI + Playwright', label: 'Claude-assisted test scripts, reviewed before merging', short: ['AI-assisted', 'Playwright tests'] },
 ];
 
 export const terms = {

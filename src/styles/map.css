@@ -343,6 +343,10 @@
   line-height: 1.1;
 }
 
+.facts .short {
+  display: none;
+}
+
 .facts dt {
   color: var(--mute);
   margin-top: 4px;
@@ -353,21 +357,6 @@
 @media (width <= 1100px) {
   .pitch {
     grid-template-columns: 1fr;
-  }
-}
-
-@media (width <= 640px) {
-  .facts {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-
-  .facts dd {
-    font-size: 20px;
-  }
-
-  .facts dt {
-    margin-top: 2px;
   }
 }
 
