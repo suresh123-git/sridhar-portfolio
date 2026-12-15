@@ -2,7 +2,7 @@
 # In Render, choose New > Blueprint and pick this repository.
 services:
   - type: web
-    name: bala-sridhar-portfolio
+    name: balasridharilla
     runtime: static
     branch: main
     autoDeployTrigger: commit
