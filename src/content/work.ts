@@ -21,8 +21,8 @@ export const workCards: WorkCard[] = [
   {
     id: 'impact',
     area: 'Business logic',
-    title: 'Caught a bug that could have made pay and tax wrong.',
-    text: 'I found a feature defect that could have miscalculated clients’ payroll. I check each product decision across payroll, STP, SuperStream and partner apps, so the highest-risk flows are tested.',
+    title: 'Stopped a tax bug before it reached clients.',
+    text: 'I caught a tax calculation defect before release that could have made clients’ pay and tax wrong, and my report got it fixed. I trace every product decision across payroll, STP, SuperStream and partner apps.',
     company: 'Payroo',
     label: 'Product impact',
     tilt: 0.48,
