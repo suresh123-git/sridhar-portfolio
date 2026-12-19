@@ -34,8 +34,8 @@ export const workCards: WorkCard[] = [
   },
   {
     id: 'partners',
-    title: 'Integration testing with third-party products.',
-    text: 'Beam, Deputy, Xero and Enable HR connect with Payroo’s payroll features. I direct testing and scope for each, plus the Android and iOS builds.',
+    title: 'Third-party integrations, tested end to end.',
+    text: 'I own integration testing between Payroo and the products connected to it: Beam, Deputy, Xero and Enable HR. Each is checked against requirements before release, as are the Android and iOS builds.',
     company: 'Payroo',
     label: 'Integration testing',
     tilt: 0.6,
