@@ -33,12 +33,20 @@ export const workCards: WorkCard[] = [
     tilt: -0.36,
   },
   {
+    id: 'partners',
+    title: 'Integration testing with third-party products.',
+    text: 'Beam, Deputy, Xero and Enable HR connect with Payroo’s payroll features. I direct testing and scope for each, plus the Android and iOS builds.',
+    company: 'Payroo',
+    label: 'Integration testing',
+    tilt: 0.6,
+  },
+  {
     id: 'ai',
     title: 'AI-assisted, human-reviewed scripts.',
     text: 'Claude and Playwright MCP help generate and debug scripts. Each is reviewed against compliance rules before merging.',
     company: 'Payroo',
     label: 'AI-assisted automation',
-    tilt: 0.6,
+    tilt: -0.6,
   },
   {
     id: 'compliance',
@@ -46,14 +54,6 @@ export const workCards: WorkCard[] = [
     text: 'STP Phase 2, SuperStream, payroll tax, pay condition priority, and the Cleaning and Hospitality awards are automated in Playwright.',
     company: 'Payroo',
     label: 'Australian payroll',
-    tilt: -0.6,
-  },
-  {
-    id: 'partners',
-    title: 'Quality across partner apps and mobile.',
-    text: 'Beam, Deputy, Xero and Enable HR embed Payroo’s payroll features. I direct scope and quality for them, plus the Android and iOS builds.',
-    company: 'Payroo',
-    label: 'Integrations',
     tilt: 0.3,
   },
   {

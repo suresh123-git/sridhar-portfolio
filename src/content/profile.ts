@@ -49,7 +49,7 @@ export const approach: Card[] = [
   { title: 'Compliance first', text: 'Cases check STP, SuperStream, payroll tax and award rules' },
   { title: 'Risk-based regression', text: 'Coverage focuses on the highest-risk flows after each product decision' },
   { title: 'Early defect detection', text: 'GitHub Actions runs the suites on every deployment and before every release' },
-  { title: 'Requirements verified', text: 'Partner apps and mobile builds are checked against requirements before release' },
+  { title: 'Integration testing', text: 'Third-party products and mobile builds are checked against requirements before release' },
 ];
 
 export const path = [

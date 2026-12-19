@@ -9,7 +9,7 @@ export const skillAreas: SkillArea[] = [
   { name: 'Framework', color: '#3b74e8', skills: ['Process owner', 'Page Object Model', 'Excel-driven data', 'Reusable utilities'] },
   { name: 'API testing', color: '#7c5ce6', skills: ['Postman', 'REST APIs', 'JSON schema', 'Payrun, Leave, Expense'] },
   { name: 'AI-assisted QA', color: '#f08a2a', skills: ['Claude', 'Playwright MCP', 'Script generation', 'Scripts reviewed first'] },
-  { name: 'Partner apps', color: '#e0453f', skills: ['Beam', 'Deputy', 'Xero', 'Enable HR'] },
+  { name: 'Integrations', color: '#e0453f', skills: ['Beam', 'Deputy', 'Xero', 'Enable HR'] },
   { name: 'Mobile', color: '#17b29a', skills: ['Android APK', 'iOS builds'] },
   { name: 'Compliance', color: '#c99a10', skills: ['STP Phase 2', 'SuperStream', 'Payroll tax', 'Award rules'] },
   { name: 'Product impact', color: '#3aa65a', skills: ['Release calls', 'Impact analysis', 'Agreed fixes'] },
