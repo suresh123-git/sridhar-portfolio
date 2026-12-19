@@ -30,8 +30,8 @@ export const workCards: WorkCard[] = [
   {
     id: 'regression',
     area: 'Business logic',
-    title: '50% less regression effort, as the only QA.',
-    text: 'I automated the critical, compliance-heavy payroll workflows on my own.',
+    title: 'Regression cut from 3–4 hours to 1.',
+    text: 'As the only QA, I automated the critical, compliance-heavy payroll workflows on my own, so each regression run takes about an hour.',
     company: 'Payroo',
     label: 'Quality Assurance Engineer',
     tilt: -0.36,
