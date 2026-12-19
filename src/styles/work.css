@@ -48,6 +48,15 @@
 
 }
 
+.cd .area {
+  color: var(--accent);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  font-family: var(--m);
+  font-size: 12px;
+}
+
 .cd h3 {
   margin-bottom: 8px;
   font-size: 18px;
