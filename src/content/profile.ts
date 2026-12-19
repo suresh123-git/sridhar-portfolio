@@ -5,7 +5,7 @@ export const profile = {
   role: 'QA Automation Engineer',
   location: 'Hyderabad, Telangana',
   email: 'balasridharilla@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/bala-sridhar-illa-6b8256330',
+  linkedin: 'https://www.linkedin.com/in/balasridharilla/',
   resume: './Illa-Bala-Sridhar-QA-Resume.pdf',
   portrait: './portrait.jpg',
   openTo:
