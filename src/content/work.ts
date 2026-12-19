@@ -21,8 +21,8 @@ export const workCards: WorkCard[] = [
   {
     id: 'impact',
     area: 'Business logic',
-    title: 'Every product decision checked for pay impact.',
-    text: 'I trace each change across payroll, STP, SuperStream and partner apps, so regression covers the highest-risk flows.',
+    title: 'Caught a bug that could have made pay and tax wrong.',
+    text: 'I found a feature defect that could have miscalculated clients’ payroll. I check each product decision across payroll, STP, SuperStream and partner apps, so the highest-risk flows are tested.',
     company: 'Payroo',
     label: 'Product impact',
     tilt: 0.48,
