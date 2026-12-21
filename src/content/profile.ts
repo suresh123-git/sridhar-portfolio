@@ -20,7 +20,7 @@ export const headline = {
 // `short` is the phone version, where the three facts sit side by side.
 export const keyFacts = [
   { value: 'Nearly 4 years', label: 'testing payroll and HR platforms', short: ['~4 years', 'payroll and HR'] },
-  { value: 'Sole QA engineer', label: 'owning quality for Payroo’s web, API, mobile and partner apps', short: ['Sole QA', 'at Payroo'] },
+  { value: 'End-to-end QA', label: 'owning quality for Payroo’s web, API, mobile and partner apps', short: ['Owns QA', 'at Payroo'] },
   { value: 'AI + Playwright', label: 'Claude-assisted test scripts, reviewed before merging', short: ['AI-assisted', 'Playwright tests'] },
 ];
 
@@ -48,7 +48,7 @@ export const stack: Card[] = [
 export const approach: Card[] = [
   { title: 'Compliance first', text: 'Cases check pay runs, payroll tax, super, STP and award rules' },
   { title: 'Risk-based regression', text: 'Coverage focuses on the highest-risk flows after each product decision' },
-  { title: 'Early defect detection', text: 'GitHub Actions runs the suites on every deployment and before every release' },
+  { title: 'CI/CD pipeline', text: 'Built in GitHub Actions to run the suites on every deployment and before every release' },
   { title: 'Integration testing', text: 'Third-party products and mobile builds are checked against requirements before release' },
 ];
 

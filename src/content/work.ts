@@ -12,7 +12,7 @@ export const workCards: WorkCard[] = [
   {
     id: 'compliance',
     area: 'Business logic',
-    title: 'Pay, tax and super, protected by automation.',
+    title: 'Payroll accuracy, protected by automation.',
     text: 'Pay runs, payroll tax, STP Phase 2, SuperStream, pay condition priority and the Cleaning and Hospitality awards are automated in Playwright. Defects lead to rule-engine fixes.',
     company: 'Payroo',
     label: 'Australian payroll',
@@ -21,8 +21,8 @@ export const workCards: WorkCard[] = [
   {
     id: 'impact',
     area: 'Business logic',
-    title: 'Stopped a tax bug before it reached clients.',
-    text: 'I caught a tax calculation defect before release that could have made clients’ pay and tax wrong, and my report got it fixed. I trace every product decision across payroll, STP, SuperStream and partner apps.',
+    title: 'Tax calculation defect resolved before release.',
+    text: 'I identified a tax calculation defect in pre-release testing and drove it to resolution, preventing incorrect pay and tax outcomes for clients. I trace every product decision across payroll, STP, SuperStream and partner apps.',
     company: 'Payroo',
     label: 'Product impact',
     tilt: 0.48,
@@ -31,7 +31,7 @@ export const workCards: WorkCard[] = [
     id: 'regression',
     area: 'Business logic',
     title: 'Regression cut from 3–4 hours to 1.',
-    text: 'As the only QA, I automated the critical, compliance-heavy payroll workflows on my own, so each regression run takes about an hour.',
+    text: 'I automated the critical, compliance-heavy payroll workflows, so each regression run takes about an hour.',
     company: 'Payroo',
     label: 'Quality Assurance Engineer',
     tilt: -0.36,
@@ -66,10 +66,10 @@ export const workCards: WorkCard[] = [
   {
     id: 'framework',
     area: 'Tech',
-    title: 'One Playwright framework for five payroll areas.',
-    text: 'Built on the Page Object Model with Excel-driven data, it sets the standard for Payrun, Leave, Expenses, STP and Superannuation scripts.',
+    title: 'Architected one framework for five payroll areas.',
+    text: 'My Playwright architecture, with Page Object Model and Excel-driven data, sets the standard for Payrun, Leave, Expenses, STP and Superannuation scripts.',
     company: 'Payroo',
-    label: 'Framework owner',
+    label: 'Framework architect and owner',
     tilt: -0.54,
   },
   {
